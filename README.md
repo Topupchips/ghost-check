@@ -4,8 +4,8 @@ Type in your username, find every public account that still has it across 400+ s
 
 ## Add it to Claude
 
-1. Download **`ghost-check.skill`** from this repo.
-2. In Claude, go to **Settings → Capabilities → Skills** and upload it.
+1. Download **`ghost-check.zip`** from this repo.
+2. In Claude, open **Customize → Skills**, click **+ → Create skill → Upload a skill**, and pick the zip. (Code execution needs to be on in Settings → Capabilities.)
 3. Ask: "Run a ghost check on my username: ____"
 
 ## Or run Sherlock yourself
